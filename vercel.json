@@ -2,6 +2,35 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(iPhone|iPad|iPod).*"
+        }
+      ],
+      "destination": "https://apps.apple.com/app/tigerbay-international/id6823727724",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*Android.*"
+        }
+      ],
+      "destination": "https://play.google.com/store/apps/details?id=com.tigerbay.tigerbay_app",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "https://tigerbayinternational.com",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "has": [
         {
