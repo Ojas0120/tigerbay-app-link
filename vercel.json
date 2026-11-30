@@ -27,7 +27,7 @@
     },
     {
       "source": "/",
-      "destination": "https://tigerbayinternational.com",
+      "destination": "https://www.tigerbayshisha.co.uk/",
       "permanent": false
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "source": "/:path*",
-      "destination": "https://tigerbayinternational.com",
+      "destination": "https://www.tigerbayshisha.co.uk/",
       "permanent": false
     }
   ]
